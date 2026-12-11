@@ -1,9 +1,8 @@
-
 {
   "deno.enable": true,
   "deno.enablePaths": [
     "./supabase/functions"
   ],
-  "deno.lint": true
+  "deno.lint": true,
+  "css.lint.unknownAtRules": "ignore"
 }
-

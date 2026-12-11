@@ -223,3 +223,15 @@ main,.footer{position:relative;z-index:2}
   .sky-map{border-radius:18px}
   .photo-placeholder{border-width:9px}
 }
+
+/* ---- Dashboard: homepage / birthday photo picker ---- */
+.image-picker{display:flex;flex-direction:column;gap:8px}
+.image-picker-label{font-size:11px;font-weight:600}
+.image-picker-body{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.image-picker-preview{width:130px;height:150px;border:2px solid var(--frame);border-radius:10px;box-shadow:0 0 0 3px var(--frame-2);background:var(--soft);display:grid;place-items:center;overflow:hidden;color:var(--muted);font-size:11px;text-align:center}
+.image-picker-preview img{width:100%;height:100%;object-fit:cover}
+.image-picker-actions{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.image-picker-actions>input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.image-picker-actions small{font-size:11px;color:var(--muted)}
+.image-picker-actions .button{cursor:pointer}
+@media(max-width:760px){.image-picker-label{font-size:13px}.image-picker-actions small{font-size:12px}.image-picker-preview{width:110px;height:130px}}
