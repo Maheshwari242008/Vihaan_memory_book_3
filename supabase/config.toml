@@ -1,0 +1,7 @@
+project_id = "replace-with-your-existing-project-ref"
+
+[functions.cloudinary-sign-upload]
+verify_jwt = true
+
+[functions.cloudinary-delete-asset]
+verify_jwt = true

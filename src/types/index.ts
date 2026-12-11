@@ -1,0 +1,4 @@
+export type Chapter = { id:string; month_number:number; title:string; subtitle:string|null; description:string|null; milestone:string|null; memory_notes:string|null; memory_date:string|null; display_order:number; is_published:boolean; created_at?:string; updated_at?:string };
+export type Photo = { id:string; month_id:string; title:string|null; caption:string|null; photo_date:string|null; cloudinary_url:string; cloudinary_public_id:string; is_featured:boolean; is_published:boolean; display_order:number; created_at?:string; updated_at?:string };
+export type WebsiteSettings = { id:string; website_title:string; website_subtitle:string; featured_image_url:string|null; featured_image_public_id:string|null; background_music_url:string|null; updated_at?:string };
+export type BirthdaySettings = { id:string; title:string; description:string|null; featured_image_url:string|null; featured_image_public_id:string|null; updated_at?:string };
